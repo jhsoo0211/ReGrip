@@ -2,6 +2,10 @@
 
 [English](README.md) | [한국어](README.ko.md)
 
+<p align="center">
+  <img src="docs/assets/intro.svg" alt="ReGrip 소개 애니메이션" width="100%">
+</p>
+
 A web prototype that turns hand-sensor input into games, training records, and progress feedback for home hand rehabilitation.
 
 Play four games with an ESP32 FSR pressure sensor or a XIAO ESP32-S3 five-finger glove, or try them with keyboard and on-screen controls. Training results stay in the browser; an optional FastAPI backend adds accounts and server synchronization. The application UI is currently in Korean.
