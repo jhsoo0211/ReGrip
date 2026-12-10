@@ -2,6 +2,10 @@
 
 [English](README.md) | [한국어](README.ko.md)
 
+<p align="center">
+  <img src="docs/assets/intro.svg" alt="ReGrip 소개 애니메이션" width="100%">
+</p>
+
 손 센서 입력을 게임·훈련 기록·피드백으로 연결하는 가정용 손 재활 웹 프로토타입입니다.
 
 ESP32 FSR 압력 센서나 XIAO ESP32-S3 다섯 손가락 장갑으로 게임 4종을 조작하거나 키보드와 화면 버튼으로 체험할 수 있습니다. 훈련 결과는 브라우저에 저장하며, FastAPI 백엔드를 함께 실행하면 계정과 서버 동기화 기능을 사용할 수 있습니다. 현재 앱 화면은 한국어로 제공합니다.
